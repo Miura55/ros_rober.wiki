@@ -8,7 +8,7 @@
 # ROSのセットアップ
 セットアップにはRaspberry Piで以下のスクリプトを実行すれば完了します。
 
-https://gist.github.com/Miura55/4d7c4002d939280dcc441fa1b210ec15#file-install_ros_melodic_raspi-sh
+[install_ros_melodic_raspi.sh](#https://gist.github.com/Miura55/4d7c4002d939280dcc441fa1b210ec15#file-install_ros_melodic_raspi-sh)
 
 ## ワークスペースの作成
 Rober用にワークスペースを作成します。以下のコマンドを実行することでワークスペースが作成されます。

@@ -22,6 +22,9 @@ catkin_init_workspace
 
 https://github.com/Miura55/ros_rober#readme
 
+# DEMO Movie
+[![image](https://user-images.githubusercontent.com/24681988/205235324-87a9eb3e-205d-44af-ab58-fa6c9cb1b406.png)](https://youtu.be/Z5F_c2MIDOw)
+
 # ブログまとめ
 
 - [ROSで動かすロボットカー作り(きれいに地図を作成できるようにしてみた編)](https://supernove.hatenadiary.jp/entry/2022/06/19/103456)
